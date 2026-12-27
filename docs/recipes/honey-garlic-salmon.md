@@ -40,16 +40,18 @@ tags:
 - <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> fresh lemon juice
 - <span class="recipe-amount" data-base="1" data-unit="tbsp">1 tbsp</span> finely diced garlic
 - <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> chopped fresh dill
-- Salt and black pepper to taste
+- Finely grated zest of <span class="recipe-amount" data-base="0.5" data-unit="lemon">½ lemon</span>
+- <span class="recipe-amount" data-base="0.5" data-unit="tsp">½ tsp</span> salt and <span class="recipe-amount" data-base="0.25" data-unit="tsp">¼ tsp</span> black pepper
 
 ## Instructions
 
-1. Heat the oven to 425°F. Pat the salmon dry, check for pin bones and cut into similar portions. Fold the thin tail under so it cooks evenly. Set skin-side down on a lined rimmed pan and season lightly. Mix melted butter, honey, lemon juice and garlic. Brush over the fish just before roasting.
-2. Roast for about 12–18 minutes for portions around an inch thick. Start checking thin pieces at 10 minutes. Check the thickest part of each portion with an instant-read thermometer. Remove pieces as they reach [145°F](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
-3. Scatter dill over the hot salmon. Spoon the cooked pan juices over each portion.
+1. Heat the oven to 425°F. Zest the lemon before juicing it. Whisk the melted butter, honey, lemon juice, zest, garlic, salt and pepper together. Save the dill for serving.
+2. Pat the salmon dry, check for pin bones and cut into portions of similar thickness. Fold the thin tail under. Lay skin-side down on a lined rimmed pan and brush with the glaze.
+3. Roast for about 12–18 minutes for inch-thick portions. Start checking thin pieces after 10 minutes. Check the thickest part of each piece with an instant-read thermometer. Remove portions as they reach [145°F](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+4. Scatter the fresh dill over the salmon just before serving.
 
 ## Cooking notes
 
-First cook planned. Thickness determines timing. If the glaze darkens early, tent loosely with foil while the center finishes.
+First cook planned. If the glaze darkens before the center is done, tent the fish loosely with foil.
 
-[Cook the full dinner with four sides](../dinners/honey-garlic-salmon-dinner.md)
+[Cook the full dinner with four sides and a 65-minute countdown](../dinners/honey-garlic-salmon-dinner.md)
