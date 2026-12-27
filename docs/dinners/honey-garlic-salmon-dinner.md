@@ -1,13 +1,13 @@
 ---
 title: Honey Garlic Salmon Dinner
-description: Crispy Parmesan potatoes, garlic broccoli, jalapeño cheddar mushrooms and lemon asparagus share the table with glazed salmon.
+description: Honey lemon salmon with crispy garlic butter potatoes and onion, roasted broccoli, cauliflower and carrots, asparagus with blistered tomatoes, and jalapeño cheddar stuffed mushrooms.
 tags:
   - Dinner Plans
 ---
 
 # Honey Garlic Salmon Dinner
 
-<p class="recipe-intro">Crispy Parmesan potatoes, garlic broccoli, jalapeño cheddar mushrooms and lemon asparagus share the table with glazed salmon.</p>
+<p class="recipe-intro">Honey lemon salmon with crispy garlic butter potatoes and onion, roasted broccoli, cauliflower and carrots, asparagus with blistered tomatoes, and jalapeño cheddar stuffed mushrooms.</p>
 
 <div class="recipe-facts">
   <span><b>Original yield</b> 5 servings</span>
@@ -39,30 +39,88 @@ tags:
 - <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> fresh lemon juice
 - <span class="recipe-amount" data-base="1" data-unit="tbsp">1 tbsp</span> finely diced garlic
 - <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> chopped fresh dill
-- Salt and black pepper to taste
+- Finely grated zest of <span class="recipe-amount" data-base="0.5" data-unit="lemon">½ lemon</span>
+- <span class="recipe-amount" data-base="0.5" data-unit="tsp">½ tsp</span> salt and <span class="recipe-amount" data-base="0.25" data-unit="tsp">¼ tsp</span> black pepper
 
-### Four sides
+### Garlic butter potatoes and roasted onion
 
-- <span class="recipe-amount" data-base="2" data-unit="lb">2 lb</span> potatoes, cut into ¾-inch cubes
-- <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> olive oil for the potatoes
-- <span class="recipe-amount" data-base="0.333333" data-unit="cup">⅓ cup</span> Kraft grated Parmesan
-- <span class="recipe-amount" data-base="1" data-unit="lb">1 lb</span> broccoli, cut into medium florets
-- <span class="recipe-amount" data-base="1" data-unit="tbsp">1 tbsp</span> olive oil and <span class="recipe-amount" data-base="1" data-unit="tsp">1 tsp</span> diced garlic for the broccoli
-- <span class="recipe-amount" data-base="6" data-unit="mushroom">6 mushrooms</span> stuffed with jalapeño cheddar, purchased ready to bake
-- <span class="recipe-amount" data-base="1" data-unit="lb">1 lb</span> trimmed asparagus
-- <span class="recipe-amount" data-base="1" data-unit="tbsp">1 tbsp</span> butter and <span class="recipe-amount" data-base="1" data-unit="tbsp">1 tbsp</span> lemon juice for the asparagus
+- <span class="recipe-amount" data-base="5" data-unit="russet potato" data-plural="russet potatoes" data-format="whole">5 russet potatoes</span>, scrubbed, skin on, cut into ¾-inch cubes
+- <span class="recipe-amount" data-base="0.5" data-unit="yellow onion">½ yellow onion</span>, cut into thick wedges
+- <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> olive oil, plus salt and pepper to taste
+- <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> melted butter, <span class="recipe-amount" data-base="1" data-unit="tbsp">1 tbsp</span> diced garlic and <span class="recipe-amount" data-base="0.5" data-unit="tsp">½ tsp</span> optional paprika
+- <span class="recipe-amount" data-base="1" data-unit="tbsp">1 tbsp</span> chopped fresh dill to finish
+
+### Roasted vegetable medley
+
+- <span class="recipe-amount" data-base="12" data-unit="baby carrot" data-max="15" data-format="whole">12–15 baby carrots</span>, halved lengthwise
+- <span class="recipe-amount" data-base="3" data-unit="cup">3 cups</span> broccoli florets
+- About <span class="recipe-amount" data-base="1" data-unit="cup">1 cup</span> cauliflower, cut into small florets
+- <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> olive oil, divided between carrots and florets
+- <span class="recipe-amount" data-base="2" data-unit="tsp">2 tsp</span> diced garlic, plus salt and pepper to taste
+
+### Lemon butter asparagus with blistered tomatoes
+
+- <span class="recipe-amount" data-base="1" data-unit="lb">1 lb</span> asparagus, woody ends trimmed
+- <span class="recipe-amount" data-base="12" data-unit="cherry tomato" data-max="15" data-plural="cherry tomatoes" data-format="whole">12–15 cherry tomatoes</span>, whole and dry
+- <span class="recipe-amount" data-base="2" data-unit="tbsp">2 tbsp</span> butter and <span class="recipe-amount" data-base="1" data-unit="tsp">1 tsp</span> diced garlic
+- <span class="recipe-amount" data-base="1" data-unit="tbsp">1 tbsp</span> fresh lemon juice, plus salt and pepper to taste
+
+### Jalapeño cheddar mushrooms
+
+- <span class="recipe-amount" data-base="6" data-unit="mushroom" data-format="whole">6 mushrooms</span> stuffed with jalapeño cheddar, purchased ready to bake
+
+## Before starting
+
+For the original five servings, set out one stick of butter, three tablespoons of diced garlic and two lemons. Zest before juicing. Keep the potato butter separate from the salmon glaze.
+
+Use two racks and a wide skillet. Put a large sheet pan up top for potatoes and carrots. Check that a smaller pan of florets and a rimmed salmon pan fit side by side below. Give the mushrooms their own small ovenproof dish alongside the potatoes. If space is tight, cook the florets in a second skillet with oil over medium-high heat for the last 10–12 minutes, adding garlic near the end.
+
+**Check the mushroom label first.** Count back its full cooking time from dinner. If it requires a different temperature, use a second oven or cook the mushrooms first and serve as a starter. Allow extra time for that option.
 
 ## Countdown to dinner
 
-First cook planned. Use two oven racks, a large sheet pan for vegetables, separate rimmed pans for the fish and mushrooms that fit side by side below, and a wide skillet. Check the mushroom label first. Follow its temperature and timing, using a separate oven if needed or baking them first and reheating as directed.
+First cook planned. The example serves at **6:00 PM**. For a different dinner hour, follow the minutes remaining.
 
-1. **65 minutes left** — Heat the oven to 425°F. Cut and dry the potatoes. Toss with their oil, pepper and a little salt. Spread flat sides down on the large pan.
-2. **45 minutes** — Roast potatoes on the upper rack. Trim the greens, chop the dill and measure the glaze ingredients. Count back the mushroom package time from serving and set an alarm.
-3. **25 minutes** — Turn the potatoes, push to one side and sprinkle with Parmesan. Toss broccoli with its oil and a pinch of salt. Spread on the other half and return to the oven. If the pan is crowded, sauté the broccoli in a second skillet instead.
-4. **20 minutes** — Pat the salmon dry, check for pin bones and cut into similar portions. Fold the thin tail under so it cooks evenly. Set skin-side down on a lined rimmed pan and season lightly. Mix melted butter, honey, lemon juice and garlic. Brush over the fish just before roasting.
-5. **17 minutes** — Put salmon on the lower rack. Allow a few extra minutes for thick pieces. If the mushroom label specifies 15 minutes at 425°F, put them in with 15 minutes left.
-6. **10 minutes** — Stir the broccoli garlic into the florets. Sauté asparagus in butter over medium heat for 5–8 minutes, tossing until bright green and just tender. Start thin spears a few minutes later.
-7. **7 minutes** — Check the thickest part of each portion with an instant-read thermometer. Remove pieces as they reach [145°F](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Recheck unfinished portions every 2–3 minutes. Pull the broccoli when browned at the tips and the potatoes when golden and fork-tender. Leave potatoes uncovered to keep them crisp.
-8. **Serve** — Finish asparagus with lemon juice and salmon with dill. Serve the mushrooms once cooked according to the package.
+### 4:55 PM · 65 minutes left
 
-If the fish needs extra time, transfer the finished vegetables to a warm platter and leave the asparagus off heat until ready to add lemon.
+Heat the oven to **425°F**. Scrub, cube and thoroughly dry the potatoes. Halve the carrots. Toss each with its share of olive oil, salt and pepper. Arrange in separate sections of the upper pan, potatoes flat side down in a single layer.
+
+### 5:15 PM · 45 minutes left
+
+Roast the potatoes and carrots. Cut the onion and florets, trim the asparagus, dry the tomatoes and chop the dill. Toss the broccoli and cauliflower with the remaining medley oil, salt and pepper.
+
+### 5:30 PM · 30 minutes left
+
+Whisk the melted butter, honey, lemon juice, zest, garlic, salt and pepper together. Save the dill for serving. In a second bowl, mix the potato butter with garlic and optional paprika.
+
+### 5:35 PM · 25 minutes left
+
+Turn the potatoes and carrots. Nestle the onion wedges among the potatoes and turn to coat in oil. Put the florets on the lower rack. Check the carrots early if very slender.
+
+### 5:40 PM · 20 minutes left
+
+Pat the salmon dry, check for pin bones and cut into portions of similar thickness. Fold the thin tail under. Lay skin-side down on a lined rimmed pan and brush with the glaze.
+
+### 5:43 PM · 17 minutes left
+
+Roast the fish on the lower rack beside the florets. Allow about 12–18 minutes for inch-thick portions. Start thicker pieces a few minutes earlier.
+
+### 5:45 PM · 15 minutes left
+
+If the mushroom label calls for 15 minutes at 425°F, put them in now. Otherwise follow the package timing.
+
+### 5:50 PM · 10 minutes left
+
+Toss the potatoes and onion with their garlic butter. Stir the medley garlic into the florets. Remove any fork-tender carrots. Melt the asparagus butter in a wide skillet over medium heat and add the asparagus. Give thin spears a couple of minutes less.
+
+### 5:53 PM · 7 minutes left
+
+Add the tomatoes to the skillet, rolling them occasionally until blistered. Check the thickest part of each piece with an instant-read thermometer. Remove portions as they reach [145°F](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures). Recheck unfinished fish every 2–3 minutes.
+
+### 5:57 PM · 3 minutes left
+
+When the asparagus is bright green and just tender, stir in its garlic for 30 seconds. Take off the heat, squeeze in the lemon juice and season. Combine browned florets with the carrots. Keep golden, fork-tender potatoes uncovered so the edges stay crisp.
+
+### 6:00 PM · Serve
+
+Finish the salmon and potatoes with their portions of fresh dill. Serve with the medley, asparagus and tomatoes, and fully cooked stuffed mushrooms. If the fish needs longer, hold the vegetables on a warm platter and add the dill just before serving.
